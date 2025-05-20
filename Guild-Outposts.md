@@ -71,7 +71,7 @@ Command: /guild outpost destroy <OutpostType>
 Example: /guild outpost destroy BARRACKS
 
 
-**Requirements:**
+**Requirements**
 Must be a Guild Officer or Guild Leader.
 Guild must have an active outpost of the specified type.
 
@@ -112,10 +112,10 @@ Check that the outpost type hasn’t already been built.
 
 **Outpost Not Functioning?**
 Confirm the chunk is still claimed by your guild.
-Check server logs for errors and report issues on [GitHub Issues](https://github.com/username/GuildWarsPlugin/issues).
+Check server logs for errors and report issues on [GitHub Issues](https://github.com/thacheesymen/clashrealms/issues).
 
 
-Need Help? Join our [Discord](https://discord.com/invite/your-discord) for support.
+Need Help? Join our [Discord](https://discord.com/invite/g7wG4MwfJn) for support.
 
 **Future Plans**
 
@@ -126,13 +126,9 @@ Need Help? Join our [Discord](https://discord.com/invite/your-discord) for suppo
 
 **Navigation**
 
-[Installation Guide](https://grok.com/chat/wiki/Installation.md)
-[Commands](https://grok.com/chat/wiki/Commands.md)
-[Permissions](https://grok.com/chat/wiki/Permissions.md)
-[Configuration](https://grok.com/chat/wiki/Configuration.md)
-[FAQ](https://grok.com/chat/wiki/FAQ.md)
-[Changelogs](https://grok.com/chat/wiki/Changelogs.md)
-
-Thank you for using GuildWarsPlugin! Build powerful outposts and dominate the server with your guild! 🛡️
-
-Version: 1.1Last Updated: May 20, 2025
+[Installation Guide](https://github.com/ThaCheesyMen/clashrealms/wiki)
+[Commands](https://github.com/ThaCheesyMen/clashrealms/wiki)
+[Permissions](https://github.com/ThaCheesyMen/clashrealms/wiki)
+[Configuration](https://github.com/ThaCheesyMen/clashrealms/wiki)
+[FAQ](https://github.com/ThaCheesyMen/clashrealms/wiki)
+[Changelogs](https://github.com/ThaCheesyMen/clashrealms/wiki)
